@@ -1,9 +1,15 @@
-.DS_Store
-data/
-cpp/libs/
-*.onnx
-*.csv
-*.zip
-*.tar.gz
-.ipynb_checkpoints/
+# Binaries & Compiled Files
 cpp/engine
+*.o
+*.dylib
+*.so
+
+# Libraries & Big Files
+cpp/libs/
+data/*.csv
+models/*.onnx
+
+# Python Environment & Cache
+__pycache__/
+*.pyc
+.DS_Store

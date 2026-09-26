@@ -1,13 +1,13 @@
-# Real-Time C++ Network Anomaly Detection Engine
+# Real-Time Network Anomaly Inference Engine (C++ / ONNX / XGBoost)
 
-A high-performance C++ network threat detection system powered by machine learning (ONNX Runtime).
+A high-performance machine learning inference engine designed for low-latency network anomaly detection. Trained in Python using XGBoost on the UNSW-NB15 dataset, serialized via ONNX, and executed in C++ using the ONNX Runtime API.
 
-## Features
-- **C++ Engine:** Low-latency packet feature processing and inference execution.
-- **ML Pipeline:** Advanced feature engineering with noise augmentation for zero-day threat generalization.
-- **Cross-Language Runtime:** Python model training exported directly to C++ via ONNX Runtime.
+## Performance Benchmarks
+* **Inference Latency:** 3.99 μs per sample
+* **Throughput Capacity:** ~250,000 predictions/sec
+* **Features Processed:** 42 network flow parameters
 
-## Project Structure
-- `cpp/` - C++ source code and ONNX inference engine
-- `python/` - Model training and feature engineering scripts
-- `Makefile` - Project build instructions
+## Tech Stack
+* **C++17** for high-throughput runtime inference
+* **Python** (XGBoost, Scikit-learn, Pandas) for feature engineering and model training
+* **ONNX Runtime** for cross-language model serialization

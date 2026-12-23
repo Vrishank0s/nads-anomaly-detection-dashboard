@@ -56,8 +56,11 @@ def verdict(label):
 
 # Only these front-end addresses may call the API from a browser (React dev servers)
 ALLOWED_ORIGINS = {
-    "http://localhost:5173", "http://127.0.0.1:5173",   # Vite
-    "http://localhost:3000", "http://127.0.0.1:3000",   # Create React App / Next
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:3000",
+    "http://127.0.0.1:3000",
+    "https://nads-anomaly-detection-dashboard.vercel.app",
 }
 app.config["MAX_CONTENT_LENGTH"] = 1_000_000  # reject request bodies larger than 1 MB
 

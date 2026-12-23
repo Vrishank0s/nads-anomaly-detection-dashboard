@@ -1,15 +1,16 @@
-# Binaries & Compiled Files
 cpp/engine
 *.o
-*.dylib
 *.so
-
-# Libraries & Big Files
-cpp/libs/
-data/*.csv
-models/*.onnx
-
-# Python Environment & Cache
+data/UNSW-NB15_1.csv
+data/UNSW-NB15_2.csv
+data/UNSW-NB15_3.csv
+data/UNSW-NB15_4.csv
+unsw-nb15.zip
+cpp/libs/onnxruntime/onnxruntime-osx-arm64-1.17.1/
+*.dSYM/
 __pycache__/
 *.pyc
+.ipynb_checkpoints/
 .DS_Store
+node_modules/
+dist/

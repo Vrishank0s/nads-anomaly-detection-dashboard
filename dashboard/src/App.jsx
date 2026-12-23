@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import './App.css'
 
-const API = 'http://127.0.0.1:5001/api'
+const API = "https://nads-anomaly-detection-dashboard.onrender.com/api"
 
 const formatProbability = (p) => `${(p * 100).toFixed(p < 0.01 ? 2 : 1)}%`
 const formatNumber = (n) => Number(n).toLocaleString('en-US', { maximumFractionDigits: 6 })
